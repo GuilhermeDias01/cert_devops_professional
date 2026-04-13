@@ -1,0 +1,13 @@
+Comando 1: Criando o arquivo notas-DLCN-modulo-1.txt com o camando touch + nome arq.
+Comando 2: pwd para verificar o diretório atual e ls-lha para listar todos arquivos incluindo os ocultos.
+Comando 4: Com o comando cat /proc/version e cat /etc/os-release conseguimos obter a versão do kernel e a distrbuição linux
+  
+Parte 2:
+Comando 1: mkdir -p backups/{config/ssh,logs/old} para criar a estrutura solicitada de diretórios
+Comando 2: ir até o diretorio /etc/ssh e depois copiar o arquivo com cp + nome arquivo + caminho de destino
+Comando 3: Dentro do diretorio informado rodamos o camando touch ../../config.placeholder.txt
+ 
+Parte 3
+Comando 1: usamos o ctrl +r e digitamos o cp para encontrar o comando, no final alteramos o final do destino para /tmp
+Comando 2: rodamos o comando alias cade='pwd' para criar o alias
+Comando 3: o comando RM não remove diretorios, ele emite uma mensagem de erro, o comando correto é o rm -rf
